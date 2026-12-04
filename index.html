@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TAS Tourism — Here to get you there | Tour Packages from Ahmedabad</title>
   <meta name="description" content="TAS Tourism — Here to get you there. Kashmir, Kerala, Manali, Rajasthan, Dubai, Bali, Thailand &amp; Europe tour packages from Ahmedabad." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -55,18 +56,22 @@
       border-bottom: 1px solid var(--border);
       box-shadow: 0 4px 20px rgba(0, 59, 111, 0.05);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 82px; }
-    .brand { display: flex; align-items: center; gap: 12px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+    .brand { display: flex; align-items: center; }
     .brand-logo-wrap {
-      width: 64px; height: 64px; border-radius: 12px;
-      overflow: hidden; background: var(--brand-blue);
-      display: grid; place-items: center;
+      height: 68px;
+      width: auto;
+      min-width: 68px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--brand-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       box-shadow: 0 4px 12px rgba(0, 104, 183, 0.25);
       flex-shrink: 0;
     }
-    .brand-logo-wrap img { width: 100%; height: 100%; object-fit: contain; background: #0068B7; }
-    .brand-text strong { display: block; font-size: 22px; font-weight: 800; color: var(--brand-blue); line-height: 1; letter-spacing: -0.02em; }
-    .brand-text span { display: block; font-family: 'Great Vibes', cursive; font-size: 19px; color: var(--brand-dark); margin-top: 2px; }
+    .brand-logo-wrap img { height: 100%; width: auto; object-fit: contain; background: #0068B7; }
 
     .menu { display: flex; gap: 26px; font-size: 14px; font-weight: 700; color: #1e293b; }
     .menu a:hover { color: var(--brand-blue); }
@@ -357,20 +362,16 @@
     <a href="#packages">Explore Packages</a>
   </div>
 
-  <!-- Header -->
+  <!-- Header (Logo Only, Extra Text Removed) -->
   <header>
     <div class="container nav">
-      <a href="#" class="brand">
+      <a href="#" class="brand" aria-label="TAS Tourism Home">
         <div class="brand-logo-wrap">
           <img
             src="logo.png.jpg"
-            alt="TAS Tourism Logo"
+            alt="TAS Tourism — Here to get you there"
             onerror="if(this.src.endsWith('logo.png.jpg')){this.src='logo.jpg';}else if(this.src.endsWith('logo.jpg')){this.src='logo.png';}else{this.style.display='none';}"
           />
-        </div>
-        <div class="brand-text">
-          <strong>TAS TOURISM</strong>
-          <span>Here to get you there</span>
         </div>
       </a>
 
@@ -624,10 +625,6 @@
               alt="TAS Tourism"
               onerror="if(this.src.endsWith('logo.png.jpg')){this.src='logo.jpg';}else if(this.src.endsWith('logo.jpg')){this.src='logo.png';}else{this.style.display='none';}"
             />
-            <div>
-              <strong style="color:#fff;font-size:20px;display:block;">TAS TOURISM</strong>
-              <span class="tagline-script" style="color:var(--sun-bright);font-size:21px;">Here to get you there</span>
-            </div>
           </div>
           <p style="font-size:14px;line-height:1.6;">Customised domestic &amp; international holidays, group trips, honeymoons, and visa assistance from Ahmedabad.</p>
         </div>
