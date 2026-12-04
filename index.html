@@ -10,7 +10,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* Exact Brand Colors Extracted from TAS Logo */
       --brand-blue: #0068B7;
       --brand-dark: #003B6F;
       --brand-light: #E6F2FB;
@@ -57,18 +56,18 @@
       border-bottom: 1px solid var(--border);
       box-shadow: 0 4px 20px rgba(0, 59, 111, 0.05);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 78px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 82px; }
     .brand { display: flex; align-items: center; gap: 12px; }
     .brand-logo-wrap {
-      width: 52px; height: 52px; border-radius: 12px;
+      width: 64px; height: 64px; border-radius: 12px;
       overflow: hidden; background: var(--brand-blue);
       display: grid; place-items: center;
       box-shadow: 0 4px 12px rgba(0, 104, 183, 0.25);
       flex-shrink: 0;
     }
-    .brand-logo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-logo-wrap img { width: 100%; height: 100%; object-fit: contain; background: #0068B7; }
     .brand-text strong { display: block; font-size: 22px; font-weight: 800; color: var(--brand-blue); line-height: 1; letter-spacing: -0.02em; }
-    .brand-text span { display: block; font-family: 'Great Vibes', cursive; font-size: 18px; color: var(--brand-dark); margin-top: 2px; }
+    .brand-text span { display: block; font-family: 'Great Vibes', cursive; font-size: 19px; color: var(--brand-dark); margin-top: 2px; }
 
     .menu { display: flex; gap: 26px; font-size: 14px; font-weight: 700; color: #1e293b; }
     .menu a:hover { color: var(--brand-blue); }
@@ -164,14 +163,14 @@
     .logo-float-badge {
       position: absolute; bottom: -18px; left: 20px; right: 20px;
       background: #fff; color: var(--ink);
-      padding: 14px 18px; border-radius: 18px;
+      padding: 12px 16px; border-radius: 18px;
       display: flex; align-items: center; gap: 14px;
       box-shadow: 0 16px 32px rgba(0, 35, 70, 0.22);
       border: 1px solid var(--border);
     }
     .logo-float-badge img {
-      width: 54px; height: 54px; border-radius: 12px;
-      object-fit: cover; background: var(--brand-blue); flex-shrink: 0;
+      width: 62px; height: 62px; border-radius: 12px;
+      object-fit: contain; background: var(--brand-blue); flex-shrink: 0;
     }
     .logo-float-badge strong { display: block; font-size: 15px; color: var(--brand-blue); }
     .logo-float-badge span { font-size: 12px; color: var(--muted); }
@@ -314,8 +313,8 @@
       margin-top: 40px;
     }
     .foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.16); }
-    .foot-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-    .foot-brand img { width: 56px; height: 56px; border-radius: 12px; border: 2px solid rgba(255,255,255,0.3); object-fit: cover; }
+    .foot-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .foot-brand img { width: 72px; height: 72px; border-radius: 14px; border: 2px solid rgba(255,255,255,0.3); object-fit: contain; background: var(--brand-blue); }
     footer h4 { color: #fff; font-size: 16px; margin-bottom: 14px; }
     footer li { list-style: none; margin-bottom: 9px; font-size: 14px; }
     footer a:hover { color: var(--sun-bright); }
@@ -364,8 +363,11 @@
     <div class="container nav">
       <a href="#" class="brand">
         <div class="brand-logo-wrap">
-          <!-- Upload your logo image to GitHub as logo.jpg -->
-          <img src="logo.jpg" alt="TAS Tourism Logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#fff;font-weight:800;font-size:16px;&quot;>TAS</span>';" />
+          <img
+            src="logo.png.jpg"
+            alt="TAS Tourism Logo"
+            onerror="if(this.src.endsWith('logo.png.jpg')){this.src='logo.jpg';}else if(this.src.endsWith('logo.jpg')){this.src='logo.png';}else{this.style.display='none';}"
+          />
         </div>
         <div class="brand-text">
           <strong>TAS TOURISM</strong>
@@ -415,7 +417,11 @@
         <div class="hero-visual">
           <img class="scenic-frame" src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=1000&q=80" alt="Kashmir Valley" />
           <div class="logo-float-badge">
-            <img src="logo.jpg" alt="TAS" onerror="this.style.display='none'" />
+            <img
+              src="logo.png.jpg"
+              alt="TAS"
+              onerror="if(this.src.endsWith('logo.png.jpg')){this.src='logo.jpg';}else if(this.src.endsWith('logo.jpg')){this.src='logo.png';}else{this.style.display='none';}"
+            />
             <div>
               <strong>TAS Tourism Ahmedabad</strong>
               <span>Flights • Hotels • Visas • Group Tours</span>
@@ -614,10 +620,14 @@
       <div class="foot-grid">
         <div>
           <div class="foot-brand">
-            <img src="logo.jpg" alt="TAS Tourism" onerror="this.style.display='none'" />
+            <img
+              src="logo.png.jpg"
+              alt="TAS Tourism"
+              onerror="if(this.src.endsWith('logo.png.jpg')){this.src='logo.jpg';}else if(this.src.endsWith('logo.jpg')){this.src='logo.png';}else{this.style.display='none';}"
+            />
             <div>
               <strong style="color:#fff;font-size:20px;display:block;">TAS TOURISM</strong>
-              <span class="tagline-script" style="color:var(--sun-bright);font-size:20px;">Here to get you there</span>
+              <span class="tagline-script" style="color:var(--sun-bright);font-size:21px;">Here to get you there</span>
             </div>
           </div>
           <p style="font-size:14px;line-height:1.6;">Customised domestic &amp; international holidays, group trips, honeymoons, and visa assistance from Ahmedabad.</p>
@@ -859,7 +869,6 @@
       document.getElementById('packages').scrollIntoView({ behavior: 'smooth' });
     }
 
-    // Destination Cards
     document.getElementById('destGrid').innerHTML = PACKAGES.slice(0, 6).map(p => `
       <a href="#packages" onclick="quickFilter('${p.loc.split(',')[0]}')" class="dest-card">
         <img src="${p.img}" alt="${p.loc}" loading="lazy" />
